@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_name">ClearSpace</string>
+    <string name="widget_label">DANAS</string>
+    <string name="widget_title">Šta ti je danas važno?</string>
+    <string name="widget_empty_intention">Zapiši kratku namjeru u aplikaciji.</string>
+    <string name="widget_action">Otvori ClearSpace</string>
+</resources>
